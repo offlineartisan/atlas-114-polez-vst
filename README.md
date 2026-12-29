@@ -1,10 +1,16 @@
 # atlas-114-polez-vst
 
-Live DAW audio-watermark & metadata detector/sanitizer wrapping `polez`
+**Band inspector** · Inspect a frequency range and audition a band.
+
+![Atlas 114 Band inspector CLAP editor with Low, High, Contrast and Monitor controls](docs/screenshot.png)
+
+[More in Spectrum and repair](https://github.com/offlineartisan/gedk-atlas#spectrum-and-repair) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [audiohacking/polez-vst](https://github.com/audiohacking/polez-vst) (Apache-2.0) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Live DAW audio-watermark & metadata detector/sanitizer wrapping `polez`
 
 ## Download (Linux & macOS CLAP)
 
